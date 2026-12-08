@@ -1,4 +1,4 @@
-### 绿叶菜 · `ahang39`
+### 绿叶菜
 
 Software engineer in Shanghai. Interested in systems, macOS tooling, and self-hosted infrastructure.
 
